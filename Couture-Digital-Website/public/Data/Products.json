@@ -1,0 +1,89 @@
+
+[
+  {
+    "id": 1,
+    "name": "Classic Cotton T-Shirt",
+    "category": "Men",
+    "price": 799,
+    "image": "/Image/men-tshirt.jpeg"
+  },
+  {
+    "id": 2,
+    "name": "Slim Fit Jeans",
+    "category": "Men",
+    "price": 1499,
+    "image": "/Image/men-jeans.jpeg"
+  },
+  {
+    "id": 3,
+    "name": "Floral Summer Dress",
+    "category": "Women",
+    "price": 1299,
+    "image": "/Image/women-dress.jpeg"
+  },
+  {
+    "id": 4,
+    "name": "Women Casual Top",
+    "category": "Women",
+    "price": 899,
+    "image": "/Image/women-top.jpeg"
+  },
+  {
+    "id": 5,
+    "name": "Kids Printed T-Shirt",
+    "category": "Kids",
+    "price": 499,
+    "image": "/Image/kids-tshirt.jpeg"
+  },
+  {
+    "id": 6,
+    "name": "Kids Denim Shorts",
+    "category": "Kids",
+    "price": 699,
+    "image": "/Image/kids-tshirt.jpeg"
+  },
+  {
+    "id": 7,
+    "name": "Running Sneakers",
+    "category": "Footwear",
+    "price": 1999,
+    "image": "/Image/Sneakers.jpeg"
+  },
+  {
+    "id": 8,
+    "name": "Casual Sandals",
+    "category": "Footwear",
+    "price": 999,
+    "image": "/Image/sandals.jpeg"
+  },
+  {
+    "id": 9,
+    "name": "Leather Wallet",
+    "category": "Accessories",
+    "price": 699,
+    "image": "/Image/wallet.jpeg"
+  },
+  {
+    "id": 10,
+    "name": "Classic Watch",
+    "category": "Accessories",
+    "price": 2499,
+    "image": "/Image/watch.jpeg"
+  },
+  {
+    "id": 11,
+    "name": "Oversized Hoodie",
+    "category": "Sale",
+    "price": 899,
+    "oldPrice": 1499,
+    "image": "/Image/hoodie.jpeg"
+  },
+  {
+    "id": 12,
+    "name": "Women Denim Jacket",
+    "category": "Sale",
+    "price": 1199,
+    "oldPrice": 1999,
+    "image": "/Image/jacket.jpeg"
+  }
+]

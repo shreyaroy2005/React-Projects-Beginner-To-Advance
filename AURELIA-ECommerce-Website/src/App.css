@@ -1,0 +1,3 @@
+.commonPadding{
+    padding: 0px clamp(1rem, 3vw, 4rem);
+}
