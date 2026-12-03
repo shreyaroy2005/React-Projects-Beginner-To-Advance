@@ -1,7 +1,7 @@
 import Hero from "../Component/Hero"
 import "../App.css"
-import LogoMarquee from "../component/Maquee";
-import HeadingText from "../component/headingText";
+import LogoMarquee from "../Component/Maquee";
+import HeadingText from "../Component/HeadingText"
 import { useContext } from "react";
 import { ProductContext } from "../ContaxtApi/ProductDataProvider"
 import Card from "../Component/Card";
