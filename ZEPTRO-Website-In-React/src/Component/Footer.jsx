@@ -4,7 +4,7 @@ function Footer(){
        <div className="w-full">
                 <div className="w-full h-full grid gap-y-5 gap-x-2 grid-cols-1 sm:grid-cols-2 md:grid-cols-3 px-4 bg-black font-serif py-10 ">
                     <div className="w-full text-start">
-                        <h1 className="text-[#bc9cf3] text-xl sm:text-2xl italic font-serif cursor-pointer">SR<span className="text-sm sm:text-base text-white">Collection</span></h1>
+                        <h1 className="text-[#bc9cf3] text-2xl md:text-3xl lg:text-4xl italic font-serif cursor-pointer">ZE<span className="text-base sm:text-lg md:text-xl text-white">Ptro</span></h1>
                         <p className="pt-4 text-white  text-sm ">Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti, aperiam. Dolor architecto provident distinctio consequatur quos? Exercitationem inventore harum ratione.</p>
                     </div>
                     <div className="w-full text-center ">
