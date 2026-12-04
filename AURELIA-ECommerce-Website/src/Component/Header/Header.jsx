@@ -1,7 +1,7 @@
 import "../../App.css";
 import { NavLink } from "react-router-dom"
 import SearchIcon from "../../Image/SearchIcon.png"
-import WishListIcon from "../../Image/WishListIcon.png"
+import WishListIcon from "../../Image/WishlistIcon.png"
 import BegIcon from "../../Image/BegIcon.png"
 import ProfileIcon from "../../Image/ProfileIcon.png"
 import { useEffect } from "react";
