@@ -1,3 +1,10 @@
-.commonPadding{
+.commonPadding {
     padding: 0px clamp(1rem, 3vw, 4rem);
+}
+
+.Gridcontainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+    gap: 15px;
+    justify-items: center;
 }

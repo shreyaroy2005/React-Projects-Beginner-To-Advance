@@ -7,7 +7,7 @@ function Hero() {
             <div className="relative w-full h-[650px]">
                 <img src={HeroImage} alt="Aurelia website hero image" className="w-full h-full object-fit-cover" />
                <div className="absolute inset-0 bg-linear-to-r from-black/75 via-black/40 to-black/30 sm:to-transparent"></div>
-                <div className="absolute mx-0 sm:mx-5 md:mx-10 my-5 sm:my-10 md:my-16 inset-0 w-full p-2 sm:w-4/5 xl:w-1/2">
+                <div className="absolute mx-0 sm:mx-5 md:mx-10 my-5 sm:my-10 md:my-16 inset-0 w-full commonPadding sm:w-4/5 xl:w-1/2">
                     <div className="flex items-center justify-center sm:justify-start gap-2 mb-4 ">
                         <div className="h-[2px] w-8 bg-[#FFDBD0]"></div>
                         <span className="text-[10px] md:text-xs font-semibold uppercase tracking-[1px] font-jakarta text-[#FFDBD0]">
@@ -27,13 +27,13 @@ function Hero() {
                             <span className="font-jakarta text-xs md:text-sm font-medium uppercase tracking-wide text-white">Explore New Season</span>
                             <img src={HeroBtnIconOne} alt="hero button icon" className="w-2.5 h-2.5" />
                         </div>
-                        <div className="border border-white/40 bg-white/10 px-5 md:px-6 py-3 md:py-3.5 transition hover:bg-white/20 flex items-center gap-2">
+                        <div className="border border-white/50 bg-white/10 px-5 md:px-6 py-3 md:py-3.5 transition hover:bg-white/20 flex items-center gap-2">
                             <img src={HeroBtnIconTwo} alt="hero button icon" className="w-2.5 h-2.5" />
                             <span className="font-jakarta text-xs md:text-sm font-medium uppercase tracking-wide text-white"> Discover Campaign</span>
                         </div>
                     </div>
-                    <div className="bg-[#303030] backdrop-blur-lg text-white flex  flex-wrap sm:flex-nowrap items-center justify-between gap-2 w-full md:w-10/12 lg:w-4/5 p-3.5 mt-5 rounded-sm">
-                        <div className="w-full text-center border border-white/20 hover:shadow-[0_0_10px_1px_rgba(255,255,255,0.25)] transition-all duration-300 rounded-sm py-2">
+                    <div className="bg-[#3030308e] backdrop-blur-lg text-white flex  flex-wrap sm:flex-nowrap items-center justify-between gap-2 w-full md:w-10/12 lg:w-4/5 p-3.5 mt-5 rounded">
+                        <div className="w-full text-center border border-white/40 hover:shadow-[0_0_10px_1px_rgba(255,255,255,0.25)] transition-all duration-300 rounded-sm py-2">
                             <p className="font-jakarta text-xs font-bold text-[#DCD9D9]">
                                 PROVENANCE
                             </p>
@@ -42,7 +42,7 @@ function Hero() {
                                    </p>
                         </div>
 
-                        <div className="w-full text-center border border-white/20 hover:shadow-[0_0_10px_1px_rgba(255,255,255,0.25)] transition-all duration-300 rounded-sm py-2">
+                        <div className="w-full text-center border border-white/40 hover:shadow-[0_0_10px_1px_rgba(255,255,255,0.25)] transition-all duration-300 rounded-sm py-2">
                             <p className="font-jakarta text-xs font-bold text-[#DCD9D9]">
                                 EDITION RUN
                             </p>
@@ -51,7 +51,7 @@ function Hero() {
                             </p>
                         </div>
 
-                        <div className="w-full text-center border border-white/20 hover:shadow-[0_0_10px_1px_rgba(255,255,255,0.25)] transition-all duration-300 rounded-sm py-2">
+                        <div className="w-full text-center border border-white/40 hover:shadow-[0_0_10px_1px_rgba(255,255,255,0.25)] transition-all duration-300 rounded-sm py-2">
                             <p className="font-jakarta text-xs font-bold text-[#DCD9D9]">
                                 MATERIAL
                             </p>
